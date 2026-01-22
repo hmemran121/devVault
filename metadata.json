@@ -1,0 +1,7 @@
+{
+  "name": "DevVault - Secure Project Credentials Manager",
+  "description": "A comprehensive project credential and details vault for developers, featuring AI-powered text-to-speech for audible project overviews.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
